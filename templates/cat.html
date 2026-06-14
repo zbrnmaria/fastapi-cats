@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профіль кота</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; margin-top: 50px; background-color: #f4f6f9;">
+    <div style="background: white; display: inline-block; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <h2>Кіт №{{ cat_id }}: <span style="color: #e056fd;">{{ cat.name }}</span></h2>
+        
+        <p style="font-size: 18px;">
+            Вік: <strong>{{ cat.age }}</strong> 
+            {% if cat.age == 1 %} рік.
+            {% elif cat.age > 1 and cat.age <= 4 %} роки.
+            {% else %} років.
+            {% endif %}
+        </p>
+        
+        <div style="margin: 20px 0;">
+            <img src="{{ cat.photo }}" alt="{{ cat.name }}" style="max-width: 400px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"/>
+        </div>
+        
+        <p style="margin-top: 25px;">
+            <a href="{{ url_for('home') }}" style="text-decoration: none; color: #333; background: #ddd; padding: 10px 20px; border-radius: 5px;">На головну</a>
+        </p>
+    </div>
+</body>
+</html>

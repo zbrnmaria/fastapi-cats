@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додати нового пухнастика</title>
+</head>
+<body style="font-family: sans-serif; max-width: 500px; margin: 50px auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+    <h2>Анкета нового котика 📝</h2>
+    
+    <form method="POST" action="/new" style="display: flex; flex-direction: column; gap: 15px;">
+        <label>
+            <strong>Кличка:</strong><br>
+            <input type="text" name="name" required style="width: 100%; padding: 8px; margin-top: 5px;">
+        </label>
+        
+        <label>
+            <strong>Посилання на фото (URL):</strong><br>
+            <input type="url" name="photo" required style="width: 100%; padding: 8px; margin-top: 5px;">
+        </label>
+        
+        <label>
+            <strong>Вік (років):</strong><br>
+            <input type="number" name="age" min="0" required style="width: 100%; padding: 8px; margin-top: 5px;">
+        </label>
+        
+        <button type="submit" style="background: #27ae60; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">
+            Зберегти котика
+        </button>
+    </form>
+    
+    <br>
+    <a href="/" style="color: #7f8c8d;">Скасувати та повернутись</a>
+</body>
+</html>
